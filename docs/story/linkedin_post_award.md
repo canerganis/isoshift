@@ -14,7 +14,7 @@ The question was simple. Replace hydrogen with deuterium and the chemistry stays
 
 I set the question and made the calls. The agents ran the calculations, searched the literature with Bond from @Valency Systems Inc. and argued every claim before it went in. Predictions were committed before the data, and the tests that failed are published next to the ones that passed.
 
-One more update: the paper is now on Valency Hub as well. It was reviewed there, and the second version answers that review: https://hub.valency.io/works/W_kqr3a38p
+One more update: the paper is now on Valency Hub as well, where it was also reviewed: https://hub.valency.io/works/W_kqr3a38p
 
 The rule still has no experimental test. It predicts that deuteration raises the diaspore to δ-AlOOH transition by about 1 GPa. The test is a matched pair of high-pressure runs on AlOOH and AlOOD. If your lab can do that, the predicted numbers and all the data are open.
 
@@ -53,7 +53,7 @@ The rule: in crystals with moderate to strong hydrogen bonds, deuteration favour
 
 Since the hackathon I derived where the slope comes from. A harmonic estimate of the O-H stretch term gives 0.32 to 0.33 meV per H per mÅ, against a stretch-only slope of 0.25 to 0.31 in the screen. Bending and libration cancel about half of it, which leaves the 0.11 to 0.13 total I reported. Note: https://doi.org/10.5281/zenodo.23597733
 
-One more update: the paper is now on Valency Hub as well. It was reviewed there, and the second version answers that review: https://hub.valency.io/works/W_kqr3a38p
+One more update: the paper is now on Valency Hub as well, where it was also reviewed: https://hub.valency.io/works/W_kqr3a38p
 
 The rule still has no experimental test. It predicts that deuteration raises the diaspore to δ-AlOOH transition by about 1 GPa. The test is a matched pair of high-pressure runs on AlOOH and AlOOD. If your lab can do that, the predicted numbers and all the data are open.
 
