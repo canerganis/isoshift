@@ -14,7 +14,7 @@ Shortened at Can's request on 14 Nov, with input from Gemini 4 Argon, relayed by
 
 IsoShift, my solo entry at the OSI Hackathon 2026, received a Judge's star from @Ben Blaiszik.
 
-Working with a team of AI agents, and Bond from @Valency Systems Inc. for the literature, I screened 220 polymorph pairs with three machine-learned potentials. The rule that came out: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
+Working with a team of AI agents, and Bond from @Valency Systems Inc. for the literature, I screened 220 polymorph pairs with three machine-learned potentials. The result is the short-bond rule: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds. It holds in 185 of 212 model evaluations, against 131 for a constant guess.
 
 It makes a testable prediction: deuteration should raise the diaspore to δ-AlOOH transition by about 1 GPa. It has not been tested experimentally yet. If your lab runs high-pressure experiments, all the data are open.
 
