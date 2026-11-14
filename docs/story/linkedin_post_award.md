@@ -10,7 +10,7 @@ Not in the post on purpose: the pending sponsor prizes (Valency, Marimo and othe
 
 ## Draft S (short, final candidate)
 
-Shortened at Can's request on 14 Nov, with input from Gemini 4 Argon, relayed by the CanOS session. It uses the notification's wording for the star and has no Valency Hub link.
+Shortened at Can's request on 14 Nov, with input from Gemini 4 Argon, relayed by the CanOS session. It uses the notification's wording for the star.
 
 IsoShift, my solo entry at the OSI Hackathon 2026, received a Judge's star from @Ben Blaiszik. Each judge had one star to give.
 
@@ -21,6 +21,7 @@ It makes a testable prediction: deuteration should raise the diaspore to δ-AlOO
 Thank you @Ben Blaiszik and the OSI team.
 
 Preprint: https://doi.org/10.26434/chemrxiv.15011133/v1
+Paper on Valency Hub: https://hub.valency.io/works/W_kqr3a38p
 Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
 
 #materialsscience #AIforScience #OSIHackathon
