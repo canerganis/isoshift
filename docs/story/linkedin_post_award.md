@@ -8,6 +8,25 @@ Not in the post on purpose: the pending sponsor prizes (Valency, Marimo and othe
 
 ---
 
+## Draft S (short, final candidate)
+
+Shortened at Can's request on 14 Nov, with input from Gemini 4 Argon, relayed by the CanOS session. It uses the notification's wording for the star and has no Valency Hub link.
+
+IsoShift, my solo entry at the OSI Hackathon 2026, received a Judge's star from @Ben Blaiszik. Each judge had one star to give.
+
+Working with a team of AI agents, and Bond from @Valency Systems Inc. for the literature, I screened 220 polymorph pairs with three machine-learned potentials. The rule that came out: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
+
+It makes a testable prediction: deuteration should raise the diaspore to δ-AlOOH transition by about 1 GPa. It has not been tested experimentally yet. If your lab runs high-pressure experiments, all the data are open.
+
+Thank you @Ben Blaiszik and the OSI team.
+
+Preprint: https://doi.org/10.26434/chemrxiv.15011133/v1
+Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
+
+#materialsscience #AIforScience #OSIHackathon
+
+---
+
 ## Draft A (recommended): story, with the Valency Hub link
 
 @Ben Blaiszik, lead organizer of the OSI Hackathon 2026, gave his Judge's star to IsoShift. Each judge had one star to give, and there were 183 entries.
