@@ -21,6 +21,7 @@ The rule still has no experimental test. It predicts that deuteration raises the
 Thank you @Ben Blaiszik and the OSI team.
 
 Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
+Preprint (ChemRxiv): https://doi.org/10.26434/chemrxiv.15011133/v1
 Code: https://github.com/canerganis/isoshift
 
 #materialsscience #AIforScience #OSIHackathon
@@ -50,7 +51,7 @@ Three weeks ago I posted a rule for how deuterium changes which crystal structur
 
 The rule: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
 
-Since the hackathon I derived where the slope comes from. A harmonic estimate of the O-H stretch term gives 0.32 to 0.33 meV per H per mÅ, against 0.25 to 0.31 fitted in the screen, and bending and libration remove about half of it. Note: https://doi.org/10.5281/zenodo.23597733
+Since the hackathon I derived where the slope comes from. A harmonic estimate of the O-H stretch term gives 0.32 to 0.33 meV per H per mÅ, against a stretch-only slope of 0.25 to 0.31 in the screen. Bending and libration cancel about half of it, which leaves the 0.11 to 0.13 total I reported. Note: https://doi.org/10.5281/zenodo.23597733
 
 The paper is on Valency Hub, where it went through an open AI review and came out as a second version: https://hub.valency.io/works/W_kqr3a38p
 
@@ -59,6 +60,7 @@ The rule still has no experimental test. It predicts that deuteration raises the
 Thank you @Ben Blaiszik and the OSI team.
 
 Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
+Preprint (ChemRxiv): https://doi.org/10.26434/chemrxiv.15011133/v1
 Code: https://github.com/canerganis/isoshift
 
 #materialsscience #AIforScience #OSIHackathon
