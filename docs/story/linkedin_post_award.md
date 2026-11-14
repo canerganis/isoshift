@@ -18,7 +18,7 @@ Working with a team of AI agents, and Bond from @Valency Systems Inc. for the li
 
 It makes a testable prediction: deuteration should raise the diaspore to δ-AlOOH transition by about 1 GPa. It has not been tested experimentally yet. If your lab runs high-pressure experiments, all the data are open.
 
-Thank you @Ben Blaiszik and the OSI team.
+Thank you @Ben Blaiszik, the OSI team and @Materials Discovery Research Institute.
 
 Paper on Valency Hub: https://hub.valency.io/works/W_kqr3a38p
 Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
