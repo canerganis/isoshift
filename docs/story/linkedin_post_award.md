@@ -1,14 +1,58 @@
-LinkedIn post for the Judge's star (draft, 14 Nov 2026; Can approves and posts it himself; @ names are LinkedIn mentions picked from the list; image: screenshot of the top of the Moment entry page showing the title and the "Judge's star" badge)
+LinkedIn post for the Judge's star (drafts, 14 Nov 2026; Can picks one, approves and posts it himself; @ names are LinkedIn mentions picked from the list; image: screenshot of the top of the Moment entry page showing the title and the "Judge's star" badge)
 
-Sources for the claims: the Moment notification (Your team won "Judge's star from Ben Blaiszik" at OSI Hackathon 2026), the event About page (lead organizer), the organizer announcement in Slack #general on 13 Nov (one star per judge), docs/story/ben_followup.md (slope numbers).
+Sources for the claims: the Moment notification (Your team won "Judge's star from Ben Blaiszik" at OSI Hackathon 2026), the event About page (lead organizer), the organizer announcement in Slack #general on 13 Nov (one star per judge), docs/story/ben_followup.md (slope numbers), docs/paper/valency_hub_submission.md (Hub v1 on 31 Oct, v2 on 9 Nov after the Valency Review), logs/bond_queries.jsonl (182 Bond queries).
+
+Not in the post on purpose: the pending sponsor prizes (Valency, Marimo and others are still being judged) and the review scores.
 
 ---
 
-IsoShift received a Judge's star at the OSI Hackathon 2026. Each judge could give one star, and @Ben Blaiszik, the lead organizer, gave his to IsoShift.
+## Draft A (recommended): story, with the Valency Hub link
 
-The entry reported the short-bond rule: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
+I entered the OSI Hackathon 2026 alone, with a team of AI agents and one question about deuterium. The project, IsoShift, has now received a Judge's star from @Ben Blaiszik, the lead organizer. Each judge had one star to give.
+
+The question was simple. Replace hydrogen with deuterium and the chemistry stays the same, but does the stable crystal structure change? Screening 220 polymorph pairs gave a rule: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
+
+I set the question and made the calls. The agents ran the calculations, searched the literature with Bond from @Valency Systems Inc. and argued every claim before it went in. Predictions were committed before the data, and the tests that failed are published next to the ones that passed.
+
+The paper is on Valency Hub, where it went through an open AI review and came out as a second version: https://hub.valency.io/works/W_kqr3a38p
+
+The rule still has no experimental test. It predicts that deuteration raises the diaspore to δ-AlOOH transition by about 1 GPa. The test is a matched pair of high-pressure runs on AlOOH and AlOOD. If your lab can do that, the predicted numbers and all the data are open.
+
+Thank you @Ben Blaiszik and the OSI team.
+
+Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
+Code: https://github.com/canerganis/isoshift
+
+#materialsscience #AIforScience #OSIHackathon
+
+---
+
+## Draft B: short
+
+Some good news from the OSI Hackathon 2026. IsoShift received a Judge's star. Each judge had one star to give, and @Ben Blaiszik, the lead organizer, gave his to this project.
+
+IsoShift is a rule for how deuterium changes which crystal structure is stable: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
+
+It has not been tested in a lab yet. If you run high-pressure experiments on AlOOH, the prediction and all the data are open.
+
+Thank you @Ben Blaiszik and the OSI team.
+
+Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
+Paper on Valency Hub: https://hub.valency.io/works/W_kqr3a38p
+
+#materialsscience #AIforScience #OSIHackathon
+
+---
+
+## Draft C: science, progress since the hackathon
+
+Three weeks ago I posted a rule for how deuterium changes which crystal structure is stable. That project, IsoShift, has now received a Judge's star at the OSI Hackathon 2026 from @Ben Blaiszik, the lead organizer. Each judge had one star to give.
+
+The rule: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
 
 Since the hackathon I derived where the slope comes from. A harmonic estimate of the O-H stretch term gives 0.32 to 0.33 meV per H per mÅ, against 0.25 to 0.31 fitted in the screen, and bending and libration remove about half of it. Note: https://doi.org/10.5281/zenodo.23597733
+
+The paper is on Valency Hub, where it went through an open AI review and came out as a second version: https://hub.valency.io/works/W_kqr3a38p
 
 The rule still has no experimental test. It predicts that deuteration raises the diaspore to δ-AlOOH transition by about 1 GPa. The test is a matched pair of high-pressure runs on AlOOH and AlOOD. If your lab can do that, the predicted numbers and all the data are open.
 
