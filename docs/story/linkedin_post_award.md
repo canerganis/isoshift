@@ -20,7 +20,6 @@ It makes a testable prediction: deuteration should raise the diaspore to δ-AlOO
 
 Thank you @Ben Blaiszik and the OSI team.
 
-Preprint: https://doi.org/10.26434/chemrxiv.15011133/v1
 Paper on Valency Hub: https://hub.valency.io/works/W_kqr3a38p
 Entry: https://scientificintelligence.org/campaigns/osi-hackathon-2026/submissions/47
 
