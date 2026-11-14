@@ -12,7 +12,7 @@ Not in the post on purpose: the pending sponsor prizes (Valency, Marimo and othe
 
 Shortened at Can's request on 14 Nov, with input from Gemini 4 Argon, relayed by the CanOS session. It uses the notification's wording for the star.
 
-IsoShift, my solo entry at the OSI Hackathon 2026, received a Judge's star from @Ben Blaiszik. Each judge had one star to give.
+IsoShift, my solo entry at the OSI Hackathon 2026, received a Judge's star from @Ben Blaiszik.
 
 Working with a team of AI agents, and Bond from @Valency Systems Inc. for the literature, I screened 220 polymorph pairs with three machine-learned potentials. The rule that came out: in crystals with moderate to strong hydrogen bonds, deuteration favours the polymorph with the shorter O-H bonds.
 
