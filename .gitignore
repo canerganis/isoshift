@@ -32,3 +32,15 @@ results/refined_structures.csv
 results/screen_run.log
 results/benchmark_mace.log
 results/validation/*.log
+
+# LaTeX build outputs and rendered video frames (regenerable)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+docs/paper/*.log
+docs/paper/mainNotes.bib
+docs/math/**/*.log
+docs/story/video/anim/
