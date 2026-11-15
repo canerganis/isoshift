@@ -180,3 +180,61 @@
 {"ts": "2026-10-22T12:40:00+0300", "tool": "semantic_search_papers", "query": "isotope effect correlates with change in X-H bond length, zero-point energy per hydrogen versus bond length, stretch bend cancellation", "purpose": "prior-art check for 'first' claim (council 11)"}
 {"ts": "2026-10-22T12:40:00+0300", "tool": "semantic_search_papers", "query": "high-throughput computation of isotope fractionation factors in minerals reduced partition function ab initio many phases (error: unavailable)", "purpose": "prior-art check for 'first' claim (council 11)"}
 {"ts": "2026-10-22T12:40:00+0300", "tool": "semantic_search_papers", "query": "Ubbelohde effect geometric isotope effect first-principles survey of hydrogen-bonded crystals deuteration lattice expansion", "purpose": "prior-art check for 'first' claim (council 11)"}
+{"sweep":"prior-art-swarm-2b","query":"deuteration favors polymorph with shorter O-H bond, isotope effect on phase stability of hydrogen-bonded crystals","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"isotope effect phase transition ammonium dihydrogen phosphate deuteration transition temperature","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"Ubbelohde effect hydrogen bond length transition temperature deuteration","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"linear relation between transition temperature and hydrogen bond length across KH2PO4-type crystals and deuterated analogues","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"nuclear quantum effects isotope substitution relative stability polymorphs hydrogen-bonded crystals","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"deuteration favours polymorph phonon free energy machine learning potential hydrogen bond benchmark","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"deuterated polymorph isotopomeric stability hydrogen bond length","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"deuteration effect on polymorph stability of molecular crystals, isotope substitution favours one polymorph","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"deuterated co-crystal melting point solubility change","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"H/D isotope effect on hydrogen-bond strength and crystal packing, deuterated drug stability","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"isotopomeric polymorphism","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"zero-point energy and phonon free energy difference of H versus D polymorphs, hydrogen bond length dependence, machine learning interatomic potential","n_results":15}
+{"sweep":"prior-art-swarm-2b","tool":"semantic_search_papers","query":"hydrogen-bond strength and O-H bond length controlling isotope fractionation between hydrous mineral polymorphs","n_results":15}
+{"sweep":"prior-art-swarm-2b","tool":"semantic_search_papers","query":"first-principles hydrogen/deuterium fractionation factor between coexisting minerals or polymorphs as a function of O-H stretching frequency","n_results":15}
+{"sweep":"prior-art-swarm-2b","tool":"search_by_abstract","query":"D/H fractionation kaolinite gibbsite boehmite goethite","n_results":15}
+{"sweep":"prior-art-swarm-2b","tool":"search_by_abstract","query":"deuterium fractionation serpentine polytypes micas amphiboles phonon","n_results":15}
+{"sweep":"prior-art-swarm-2b","tool":"semantic_search_papers","query":"hydrogen isotope equilibrium fractionation correlated with O-H stretching frequency or hydrogen bond length across hydrous minerals","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"deuteration favours polymorph with shorter O-H bond, isotope effect on phase stability hydrogen-bonded crystals","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"zero-point energy isotope polymorph free energy difference O-H stretch","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"quasi-harmonic phonon free energy H/D isotope substitution phase stability of hydroxide or hydrate crystals","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"deuterated polymorph O-D bond length shorter stability isotope","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"universal machine learning interatomic potential phonon free energy hydrogen versus deuterium polymorph ranking","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"isotope effect on ice phase boundaries and polymorph stability, H2O versus D2O, nuclear quantum effects","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"isotope ice polymorph deuterated","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"quantum nuclear effects ice phase free energy hydrogen bond","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"deuteration isotope polymorph stability phonon free energy","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"isotope substitution favours polymorph with shorter O-H bond zero-point energy hydrogen bond strength","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"isotopic polymorphism deuterated hydrogen bonded crystals phase transition","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"deuterium ferroelectric Curie temperature isotope effect","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"Ubbelohde effect hydrogen bond length deuteration correlation many compounds","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"machine learning potential isotope effect zero-point energy hydrogen vs deuterium polymorph free energy","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"hydrogen deuterium isotope effect on polymorph stability in metal hydrides","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"deuterated complex hydride phase transition isotope effect borohydride alanate","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"hydrogen bond strength isotope effect polymorph selection deuteration","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"Ubbelohde isotope effect transition metal hydride crystal structure phase transition H versus D","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"quasiharmonic zero-point energy isotope dependence of complex hydride polymorph stability ab initio","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"isotope effect polymorph stability deuterated hydrate","n_results":0}
+{"sweep":"prior-art-swarm-2b","query":"deuteration polymorph hydrogen bond strength free energy","n_results":0}
+{"sweep":"prior-art-swarm-2b","query":"H/D isotope effect phase stability hydrogen bond length","n_results":0}
+{"sweep":"prior-art-swarm-2b","query":"clathrate hydrate deuterium decomposition temperature","n_results":0}
+{"sweep":"prior-art-swarm-2b","query":"gas hydrate D2O H2O dissociation pressure isotope","n_results":0}
+{"sweep":"prior-art-swarm-2b","query":"salt hydrate deuterated decomposition temperature isotope","n_results":0}
+{"sweep":"prior-art-swarm-2b","query":"deuteration hydrogen bond polymorph","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"isotope hydrogen bond polymorphism","n_results":20}
+{"sweep":"prior-art-swarm-2b","query":"zero-point energy reorders polymorph energy ranking in crystal structure prediction","tool":"semantic_search_papers","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"quantum nuclear effects and phonon free energy in organic crystal polymorph stability, X23 benchmark","tool":"semantic_search_papers","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"zero-point energy polymorph","tool":"search_by_abstract","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"isotope substitution polymorph stability","tool":"search_by_abstract","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"zero-point vibrational energy hydrogen bond O-H bond length polymorph energy difference","tool":"search_by_abstract","n_results":15}
+{"sweep":"prior-art-swarm-2b","query":"isotope effect on relative stability of crystal polymorphs computed from phonons with machine learning potentials","tool":"semantic_search_papers","n_results":15}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"Bridgman 1935 phase diagram of heavy water triple point ice I II III pressure temperature","source":"WebSearch (no primary numbers; Bridgman 1935 citation only)"}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"IAPWS revised release pressure along melting and sublimation curves ordinary water triple points ice Ih III","source":"WebSearch: IAPWS R14-08(2011) gives Ih-III-L only, no Ih-II-III"}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"Bridgman 1912 Water, in the liquid and five solid forms, under pressure full text","source":"WebSearch -> JSTOR 10.2307/20022754 (JS-blocked); archive.org proceedingsofame47amer"}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"archive.org proceedingsofame47amer djvu text + page images n588 (p.483 Table XI), n597 (p.492 Table XV), n629 (p.524 Table XXVIII)","source":"Bridgman, Proc. Am. Acad. Arts Sci. 47, 441-558 (1912), read on page scans"}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"doi 10.1063/1.1749561 Bridgman 1935 J. Chem. Phys. 3, 597 full text","source":"pubs.aip.org: abstract only, PDF paywalled"}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"Herrig Thol Harvey Lemmon 2018 heavy water EOS Table 4 Bridgman triple points","source":"srd.nist.gov/jpcrdreprint/1.5053993.pdf: only solid-solid-liquid triple points, no Ih-II-III"}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"archive.org Bridgman Collected Experimental Papers 1964 vols 2-5 heavy water","source":"archive.org: lending-restricted, text 401, not read"}
+{"date":"2026-11-09","task":"C-terra-v2 W4","query":"D2O ice Ih II III triple point measured heavy ice phase boundary","source":"WebSearch: no primary D2O Ih-II-III value found"}
