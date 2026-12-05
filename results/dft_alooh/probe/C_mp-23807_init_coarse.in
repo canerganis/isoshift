@@ -1,0 +1,4 @@
+init
+&inputph
+  prefix='ph23807', outdir='/kaggle/working/tmp', ldisp=.true., nq1=2, nq2=2, nq3=2, only_init=.true., fildyn='ph23807_coarse.dyn'
+/

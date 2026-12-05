@@ -1,0 +1,35 @@
+&control
+  calculation='vc-relax', prefix='rx23807', outdir='/kaggle/working/tmp', pseudo_dir='/kaggle/working/pseudo',
+  tprnfor=.true., tstress=.true., disk_io='low' , nstep=150, etot_conv_thr=1e-8, forc_conv_thr=7.8e-6
+/
+&system
+  ibrav=0, nat=8, ntyp=3, ecutwfc=60, ecutrho=480, occupations='fixed' 
+/
+&electrons
+  conv_thr=1e-10, mixing_beta=0.5
+/
+&ions
+  ion_dynamics='bfgs'
+/
+&cell
+  cell_dynamics='bfgs', press=0.0, press_conv_thr=0.2
+/
+ATOMIC_SPECIES
+Al 26.9815385 Al.pbe-n-kjpaw_psl.1.0.0.UPF
+O 15.999 O.pbe-n-kjpaw_psl.1.0.0.UPF
+H 1.00782503 H.pbe-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+2.8615460000 0.0000000000 0.0000000000
+0.0000000000 4.2634780000 0.0000000000
+0.0000000000 0.0000000000 4.7699740000
+ATOMIC_POSITIONS crystal
+Al 0.5000000000 0.2763370000 0.4911190000
+Al 0.0000000000 0.7236630000 0.9911190000
+H 0.5000000000 0.1945060000 0.9769600000
+H 0.0000000000 0.8054940000 0.4769600000
+O 0.0000000000 0.5025210000 0.6487780000
+O 0.5000000000 0.4974790000 0.1487780000
+O 0.0000000000 0.0009360000 0.3485530000
+O 0.5000000000 0.9990640000 0.8485530000
+K_POINTS automatic
+9 6 6 0 0 0

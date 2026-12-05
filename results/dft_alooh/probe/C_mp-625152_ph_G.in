@@ -1,0 +1,5 @@
+timing
+&inputph
+  prefix='ph625152', outdir='/kaggle/working/tmp', tr2_ph=1e-14, start_irr=1, last_irr=3, fildyn='ph625152_G.dyn'
+/
+0.0 0.0 0.0

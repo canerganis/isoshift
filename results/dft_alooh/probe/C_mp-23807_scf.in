@@ -1,0 +1,30 @@
+&control
+  calculation='scf', prefix='ph23807', outdir='/kaggle/working/tmp', pseudo_dir='/kaggle/working/pseudo',
+  tprnfor=.true., tstress=.true., disk_io='low' 
+/
+&system
+  ibrav=0, nat=8, ntyp=3, ecutwfc=60, ecutrho=480, occupations='fixed' 
+/
+&electrons
+  conv_thr=1e-12, mixing_beta=0.5
+/
+
+ATOMIC_SPECIES
+Al 26.9815385 Al.pbe-n-kjpaw_psl.1.0.0.UPF
+O 15.999 O.pbe-n-kjpaw_psl.1.0.0.UPF
+H 1.00782503 H.pbe-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+2.8636493840 0.0000000000 0.0000000000
+0.0000000000 4.2564175600 0.0000000000
+0.0000000000 0.0000000000 4.7653357460
+ATOMIC_POSITIONS crystal
+Al 0.5000000000 0.2749058649 0.4917982551
+Al 0.0000000000 0.7250941351 0.9917982551
+H 0.5000000000 0.1979677888 0.9766701710
+H 0.0000000000 0.8020322112 0.4766701710
+O -0.0000000000 0.5030041720 0.6484994436
+O 0.5000000000 0.4969958280 0.1484994436
+O -0.0000000000 -0.0006392052 0.3484421303
+O 0.5000000000 1.0006392052 0.8484421303
+K_POINTS automatic
+9 6 6 0 0 0

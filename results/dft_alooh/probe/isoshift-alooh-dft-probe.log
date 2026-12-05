@@ -1,0 +1,98 @@
+[{"stream_name":"stdout","time":1.114100818,"data":"$ nproc; lscpu | grep -E 'Model name|^CPU\\(s\\)|Thread|Core|Socket'; free -g; df -h /kaggle/working | tail -1\n"}
+,{"stream_name":"stdout","time":1.114161067,"data":"[exit 0, 0.0 s]\n"}
+,{"stream_name":"stdout","time":1.114166714,"data":"4\n"}
+,{"stream_name":"stdout","time":1.114169456,"data":"CPU(s):                                  4\n"}
+,{"stream_name":"stdout","time":1.114172099,"data":"Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\n"}
+,{"stream_name":"stdout","time":1.114174666,"data":"Thread(s) per core:                      2\n"}
+,{"stream_name":"stdout","time":1.114177146,"data":"Core(s) per socket:                      2\n"}
+,{"stream_name":"stdout","time":1.114179584,"data":"Socket(s):                               1\n"}
+,{"stream_name":"stdout","time":1.114182488,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.114185035,"data":"Mem:              31           0          26           0           4          30\n"}
+,{"stream_name":"stdout","time":1.114187579,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":1.114190058,"data":"/dev/loop2       20G  128K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.114192766,"data":"\n"}
+,{"stream_name":"stdout","time":1.114195079,"data":"\n"}
+,{"stream_name":"stdout","time":16.423978907,"data":"$ cd /tmp \u0026\u0026 curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj bin/micromamba \u0026\u0026 /tmp/bin/micromamba create -y -q -p /tmp/qe -c conda-forge qe=7.6 openmpi\n"}
+,{"stream_name":"stdout","time":16.424024056,"data":"[exit 0, 15.3 s]\n"}
+,{"stream_name":"stdout","time":16.424029577,"data":"bin/micromamba\n"}
+,{"stream_name":"stdout","time":16.424033611,"data":"setting libfabric environment variables for conda-build\n"}
+,{"stream_name":"stdout","time":16.424037601,"data":"FI_PROVIDER=tcp\n"}
+,{"stream_name":"stdout","time":16.42404138,"data":"setting libfabric environment variables for conda-build\n"}
+,{"stream_name":"stdout","time":16.42404563,"data":"FI_PROVIDER=tcp\n"}
+,{"stream_name":"stdout","time":16.424049372,"data":"setting openmpi environment variables for conda-build\n"}
+,{"stream_name":"stdout","time":16.424053261,"data":"\n"}
+,{"stream_name":"stdout","time":16.424056869,"data":"\n"}
+,{"stream_name":"stdout","time":16.484108968,"data":"$ /tmp/bin/micromamba list -p /tmp/qe | grep -E '^ *(qe|openmpi) '\n"}
+,{"stream_name":"stdout","time":16.484140172,"data":"[exit 0, 0.1 s]\n"}
+,{"stream_name":"stdout","time":16.484145133,"data":"  openmpi            5.0.11        hee33aa4_1                conda-forge\n"}
+,{"stream_name":"stdout","time":16.484148961,"data":"  qe                 7.6           mpi_openmpi_hdb26816_104  conda-forge\n"}
+,{"stream_name":"stdout","time":16.484152566,"data":"\n"}
+,{"stream_name":"stdout","time":16.48415594,"data":"\n"}
+,{"stream_name":"stdout","time":532.804884828,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 pw.x -nk 2 -in /kaggle/working/A_dia_scf_np2.in \u003e /kaggle/working/A_dia_scf_np2.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":532.805034833,"data":"[exit 0, 515.2 s]\n"}
+,{"stream_name":"stdout","time":532.805040654,"data":"\n"}
+,{"stream_name":"stdout","time":532.80504403,"data":"\n"}
+,{"stream_name":"stdout","time":1076.338482829,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 4 pw.x -nk 2 -in /kaggle/working/A_dia_scf_np4.in \u003e /kaggle/working/A_dia_scf_np4.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":1076.338872067,"data":"[exit 0, 543.5 s]\n"}
+,{"stream_name":"stdout","time":1076.3388886,"data":"\n"}
+,{"stream_name":"stdout","time":1076.33889269,"data":"\n"}
+,{"stream_name":"stdout","time":2338.55067194,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 pw.x -nk 2 -in /kaggle/working/B_mp-23807_vcrelax.in \u003e /kaggle/working/B_mp-23807_vcrelax.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":2338.550716654,"data":"[exit 0, 1262.2 s]\n"}
+,{"stream_name":"stdout","time":2338.55072395,"data":"\n"}
+,{"stream_name":"stdout","time":2338.55072889,"data":"\n"}
+,{"stream_name":"stdout","time":8517.254403615,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 pw.x -nk 2 -in /kaggle/working/B_mp-625152_vcrelax.in \u003e /kaggle/working/B_mp-625152_vcrelax.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":8517.254575803,"data":"[exit 0, 6178.7 s]\n"}
+,{"stream_name":"stdout","time":8517.254590779,"data":"\n"}
+,{"stream_name":"stdout","time":8517.254598232,"data":"\n"}
+,{"stream_name":"stdout","time":8722.956434531,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 pw.x -nk 2 -in /kaggle/working/C_mp-23807_scf.in \u003e /kaggle/working/C_mp-23807_scf.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":8722.956478537,"data":"[exit 0, 205.7 s]\n"}
+,{"stream_name":"stdout","time":8722.956485261,"data":"\n"}
+,{"stream_name":"stdout","time":8722.95649023,"data":"\n"}
+,{"stream_name":"stdout","time":8724.56139482,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-23807_init_coarse.in \u003e /kaggle/working/C_mp-23807_init_coarse.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":8724.561433034,"data":"[exit 1, 1.6 s]\n"}
+,{"stream_name":"stdout","time":8724.561439007,"data":"\n"}
+,{"stream_name":"stdout","time":8724.561442316,"data":"\n"}
+,{"stream_name":"stdout","time":8726.173478435,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-23807_init_fine.in \u003e /kaggle/working/C_mp-23807_init_fine.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":8726.17350983,"data":"[exit 1, 1.6 s]\n"}
+,{"stream_name":"stdout","time":8726.173515959,"data":"\n"}
+,{"stream_name":"stdout","time":8726.173520572,"data":"\n"}
+,{"stream_name":"stdout","time":9251.879104781,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-23807_ph_G.in \u003e /kaggle/working/C_mp-23807_ph_G.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":9251.879147975,"data":"[exit 0, 525.7 s]\n"}
+,{"stream_name":"stdout","time":9251.879155308,"data":"\n"}
+,{"stream_name":"stdout","time":9251.87916016,"data":"\n"}
+,{"stream_name":"stdout","time":10408.524396559,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-23807_ph_X.in \u003e /kaggle/working/C_mp-23807_ph_X.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":10408.524443662,"data":"[exit 0, 1156.6 s]\n"}
+,{"stream_name":"stdout","time":10408.52445075,"data":"\n"}
+,{"stream_name":"stdout","time":10408.524454314,"data":"\n"}
+,{"stream_name":"stdout","time":11020.754182407,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 pw.x -nk 2 -in /kaggle/working/C_mp-625152_scf.in \u003e /kaggle/working/C_mp-625152_scf.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":11020.754226552,"data":"[exit 0, 612.2 s]\n"}
+,{"stream_name":"stdout","time":11020.754233371,"data":"\n"}
+,{"stream_name":"stdout","time":11020.754262666,"data":"\n"}
+,{"stream_name":"stdout","time":11022.383939159,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-625152_init_coarse.in \u003e /kaggle/working/C_mp-625152_init_coarse.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":11022.384040492,"data":"[exit 1, 1.6 s]\n"}
+,{"stream_name":"stdout","time":11022.384045482,"data":"\n"}
+,{"stream_name":"stdout","time":11022.384048387,"data":"\n"}
+,{"stream_name":"stdout","time":11023.988270555,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-625152_init_fine.in \u003e /kaggle/working/C_mp-625152_init_fine.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":11023.988302248,"data":"[exit 1, 1.6 s]\n"}
+,{"stream_name":"stdout","time":11023.988307541,"data":"\n"}
+,{"stream_name":"stdout","time":11023.988311597,"data":"\n"}
+,{"stream_name":"stdout","time":12611.738040218,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-625152_ph_G.in \u003e /kaggle/working/C_mp-625152_ph_G.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":12611.738110405,"data":"[exit 0, 1587.7 s]\n"}
+,{"stream_name":"stdout","time":12611.738117559,"data":"\n"}
+,{"stream_name":"stdout","time":12611.738121641,"data":"\n"}
+,{"stream_name":"stdout","time":14691.862379728,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 ph.x -in /kaggle/working/C_mp-625152_ph_X.in \u003e /kaggle/working/C_mp-625152_ph_X.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":14691.86257333,"data":"[exit 0, 2080.1 s]\n"}
+,{"stream_name":"stdout","time":14691.862585498,"data":"\n"}
+,{"stream_name":"stdout","time":14691.862591073,"data":"\n"}
+,{"stream_name":"stdout","time":24555.072257097,"data":"$ cd /kaggle/working \u0026\u0026 mpirun --allow-run-as-root --oversubscribe -np 2 pw.x -nk 2 -in /kaggle/working/D_dia_96_fd_scf.in \u003e /kaggle/working/D_dia_96_fd_scf.out 2\u003e\u00261\n"}
+,{"stream_name":"stdout","time":24555.072794051,"data":"[exit 0, 9863.2 s]\n"}
+,{"stream_name":"stdout","time":24555.072813144,"data":"\n"}
+,{"stream_name":"stdout","time":24555.072818382,"data":"\n"}
+,{"stream_name":"stdout","time":24555.378722366,"data":"PROBE DONE\n"}
+,{"stream_name":"stderr","time":24558.943335897,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":24558.943376748,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":24559.362782343,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":24559.362813964,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":24561.497272334,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":24562.988951194,"data":"[NbConvertApp] Writing 342568 bytes to __results__.html\n"}
+]

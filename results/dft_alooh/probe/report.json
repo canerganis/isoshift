@@ -1,0 +1,236 @@
+{
+  "steps": {
+    "A_dia_scf_np2": {
+      "n_scf_iter_total": 27,
+      "pwscf_line": "PWSCF        :   8m23.50s CPU   8m33.57s WALL",
+      "E_Ry": -497.52589441,
+      "n_k": "40",
+      "ram_est": "392.89 MB",
+      "ram_total": "751.58 MB",
+      "total_force_last": 0.033007,
+      "P_kbar_last": 77.9,
+      "job_done": true,
+      "bfgs_converged": false,
+      "rc": 0,
+      "wall_s": 515.2,
+      "np": 2,
+      "s_per_scf_iter": 19.08
+    },
+    "A_dia_scf_np4": {
+      "n_scf_iter_total": 28,
+      "pwscf_line": "PWSCF        :   8m30.30s CPU   9m 1.78s WALL",
+      "E_Ry": -497.52589441,
+      "n_k": "40",
+      "ram_est": "199.09 MB",
+      "ram_total": "762.17 MB",
+      "total_force_last": 0.033007,
+      "P_kbar_last": 77.93,
+      "job_done": true,
+      "bfgs_converged": false,
+      "rc": 0,
+      "wall_s": 543.5,
+      "np": 4,
+      "s_per_scf_iter": 19.41
+    },
+    "B_mp-23807_vcrelax": {
+      "n_scf_iter_total": 188,
+      "pwscf_line": "PWSCF        :  20m28.60s CPU  21m 0.54s WALL",
+      "E_Ry": -248.75044873,
+      "n_k": "80",
+      "ram_est": "195.58 MB",
+      "ram_total": "374.12 MB",
+      "total_force_last": 3.7e-05,
+      "P_kbar_last": -0.0,
+      "job_done": true,
+      "bfgs_converged": false,
+      "rc": 0,
+      "wall_s": 1262.2,
+      "np": 2,
+      "s_per_scf_iter": 6.71
+    },
+    "B_mp-625152_vcrelax": {
+      "n_scf_iter_total": 385,
+      "pwscf_line": "PWSCF        :      1h40m CPU      1h42m WALL",
+      "E_Ry": -497.53428298,
+      "n_k": "40",
+      "ram_est": "414.65 MB",
+      "ram_total": "793.86 MB",
+      "total_force_last": 6.1e-05,
+      "P_kbar_last": -0.22,
+      "job_done": true,
+      "bfgs_converged": true,
+      "rc": 0,
+      "wall_s": 6178.7,
+      "np": 2,
+      "s_per_scf_iter": 16.05
+    },
+    "C_mp-23807_scf": {
+      "n_scf_iter_total": 33,
+      "pwscf_line": "PWSCF        :   3m18.44s CPU   3m24.02s WALL",
+      "E_Ry": -248.75042805,
+      "n_k": "80",
+      "ram_est": "189.81 MB",
+      "ram_total": "362.63 MB",
+      "total_force_last": 3.3e-05,
+      "P_kbar_last": 0.01,
+      "job_done": true,
+      "bfgs_converged": false,
+      "rc": 0,
+      "wall_s": 205.7,
+      "np": 2,
+      "s_per_scf_iter": 6.23
+    },
+    "C_mp-23807_init_coarse": {
+      "rc": 1,
+      "wall_s": 1.6,
+      "n_irreps": [],
+      "irr_done": 0,
+      "n_q": 0,
+      "job_done": false,
+      "iters_per_irr": []
+    },
+    "C_mp-23807_init_fine": {
+      "rc": 1,
+      "wall_s": 1.6,
+      "n_irreps": [],
+      "irr_done": 0,
+      "n_q": 0,
+      "job_done": false,
+      "iters_per_irr": []
+    },
+    "C_mp-23807_ph_G": {
+      "rc": 0,
+      "wall_s": 525.7,
+      "n_irreps": [
+        24
+      ],
+      "irr_done": 3,
+      "n_q": 0,
+      "job_done": true,
+      "iters_per_irr": [
+        8
+      ],
+      "s_per_irrep": 175.2
+    },
+    "C_mp-23807_ph_X": {
+      "rc": 0,
+      "wall_s": 1156.6,
+      "n_irreps": [
+        12
+      ],
+      "irr_done": 3,
+      "n_q": 0,
+      "job_done": true,
+      "iters_per_irr": [
+        7
+      ],
+      "s_per_irrep": 385.5
+    },
+    "C_mp-625152_scf": {
+      "n_scf_iter_total": 35,
+      "pwscf_line": "PWSCF        :   9m56.62s CPU  10m10.57s WALL",
+      "E_Ry": -497.53428298,
+      "n_k": "40",
+      "ram_est": "406.16 MB",
+      "ram_total": "776.90 MB",
+      "total_force_last": 6.1e-05,
+      "P_kbar_last": -0.22,
+      "job_done": true,
+      "bfgs_converged": false,
+      "rc": 0,
+      "wall_s": 612.2,
+      "np": 2,
+      "s_per_scf_iter": 17.49
+    },
+    "C_mp-625152_init_coarse": {
+      "rc": 1,
+      "wall_s": 1.6,
+      "n_irreps": [],
+      "irr_done": 0,
+      "n_q": 0,
+      "job_done": false,
+      "iters_per_irr": []
+    },
+    "C_mp-625152_init_fine": {
+      "rc": 1,
+      "wall_s": 1.6,
+      "n_irreps": [],
+      "irr_done": 0,
+      "n_q": 0,
+      "job_done": false,
+      "iters_per_irr": []
+    },
+    "C_mp-625152_ph_G": {
+      "rc": 0,
+      "wall_s": 1587.7,
+      "n_irreps": [
+        48
+      ],
+      "irr_done": 3,
+      "n_q": 0,
+      "job_done": true,
+      "iters_per_irr": [
+        8
+      ],
+      "s_per_irrep": 529.2
+    },
+    "C_mp-625152_ph_X": {
+      "rc": 0,
+      "wall_s": 2080.1,
+      "n_irreps": [
+        24
+      ],
+      "irr_done": 3,
+      "n_q": 0,
+      "job_done": true,
+      "iters_per_irr": [
+        5
+      ],
+      "s_per_irrep": 693.4
+    },
+    "D_dia_96_fd_scf": {
+      "n_scf_iter_total": 31,
+      "pwscf_line": "PWSCF        :      2h41m CPU      2h44m WALL",
+      "E_Ry": -2985.20563266,
+      "n_k": "10",
+      "ram_est": "3.82 GB",
+      "ram_total": "7.43 GB",
+      "total_force_last": 0.008194,
+      "P_kbar_last": -0.22,
+      "job_done": true,
+      "bfgs_converged": false,
+      "rc": 0,
+      "wall_s": 9863.2,
+      "np": 2,
+      "s_per_scf_iter": 318.17
+    }
+  },
+  "machine": "4\nCPU(s):                                  4\nModel name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\nThread(s) per core:                      2\nCore(s) per socket:                      2\nSocket(s):                               1\n               total        used        free      shared  buff/cache   available\nMem:              31           0          26           0           4          30\nSwap:              0           0           0\n/dev/loop2       20G  128K   20G   1% /kaggle/working\n",
+  "install": {
+    "rc": 0,
+    "s": 15.3
+  },
+  "versions": "  openmpi            5.0.11        hee33aa4_1                conda-forge\n  qe                 7.6           mpi_openmpi_hdb26816_104  conda-forge\n",
+  "elapsed_s": 24554.3,
+  "pseudos": {
+    "H.pbe-kjpaw_psl.1.0.0.UPF": "dd48be99c7a91c4163ed123cdac938af189a9f62f382c41e3f664d00a586839d",
+    "O.pbe-n-kjpaw_psl.1.0.0.UPF": "6d4f573d1f5d8fab1d334ed76fefbac21fdbb2c406af7f85ab8c6aab0e84ccc0",
+    "Al.pbe-n-kjpaw_psl.1.0.0.UPF": "450c947cbbf30c33a5a77685bbe9a270947816f8a93837c02c749d0ee4e3ab4a"
+  },
+  "structures_sha256": "3a0e7eac40f6309e357131bbb41d31ba0a24f3c40f51c609cc296d0be9cff385",
+  "kgrid": {
+    "mp-625152": [
+      6,
+      3,
+      9
+    ],
+    "mp-23807": [
+      9,
+      6,
+      6
+    ]
+  },
+  "best_np": 2,
+  "relaxed_saved": true,
+  "done": true
+}
