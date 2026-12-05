@@ -48,3 +48,5 @@ The probe was also not clean (δ relax not accepted, q-list step failed). Under 
 * Record max force and max stress components in the report, so the gate needs no hand parsing.
 * For B: main k spacing 0.32, and the diaspore interior q at (0, 0, 1/3) in MP axes. (1/3, 0, 0) is not on the 2×1×3 grid.
 * Fix the q-list step with `lqdir=.true.`.
+
+**Outcome, 6 Dec 2026:** Can stopped the DFT check here (option C) after decision 20 (`docs/decisions/20-journal-readiness.md`). Only the probe ran.

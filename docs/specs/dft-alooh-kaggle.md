@@ -63,6 +63,17 @@ Budget proposal: 60 Kaggle notebook-hours, cap 80 including the probe. From the 
 
 After the probe the conductor brings Can: the measured forecast for both routes, the recommended route (cheaper complete route that fits 80 h, 30 GB RAM and 20 GB output; matched FD on a tie), and the number of sessions. Production starts only on Can's go. If neither route fits, the forecast and the options are reported instead. Skipped or timed-out probe steps count as missing measurements.
 
+## Amendment 1 (6 Dec 2026): option B, staged
+
+**Withdrawn on 6 Dec 2026, not executed.** After decision 20 Can stopped the check at the probe (option C). Kept as a record of the plan; the addendum P13a was never committed or used.
+
+The probe forecast (`dft-alooh-forecast.md`) puts the plan above at about 280 to 340 notebook-hours, over the 80 h cap. Can chose option B, the matched-range DFPT, staged with a cost stop at 95 h. It is scored by the separate addendum `docs/predictions/P13a_dft_alooh_matched.md`. P13 stays unscored until a range row exists.
+
+* Main setting: 70/560 Ry, k 0.32 Å⁻¹. DFPT q grids: δ 3×2×2 and diaspore 2×1×3 in MP axes. Born charges and dielectric tensor come from the Γ calculation (`epsil=.true.`).
+* **Stage 1:** two private notebooks in parallel, one per phase. Each lane runs a vc-relax from the probe geometry, with a retry from the last geometry if BFGS stops, and then an SCF. It then lists its q points (`only_init`, `lqdir=.true.`) and runs DFPT one q at a time in an order that puts an interior q early. The lane stops cleanly before the 12 h limit and saves a checksummed checkpoint. Later sessions mount it and continue with `recover=.true.`.
+* **Decision point after the first session of both lanes:** recompute the forecast from the measured interior-q timings and apply the 95 h stop rule.
+* **Stage 2:** finish the remaining q points, then run the Γ-only control pairs (k 0.25, 60/480, tight solver, each with its own relax), integrate, and score P13a.
+
 ## 6. Output
 
 `docs/findings/F14-dft-alooh.md` (number to be checked when written): X with U and grade, both phase shifts, NAC-on value, the P13 verdicts per model, the MLIP split, every convergence row, every failed or incomplete run. Results under `results/dft_alooh/`. Whether it enters the paper is Can's call.
