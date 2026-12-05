@@ -1,53 +1,68 @@
-# DFT check of the AlOOH isotope double difference on Kaggle CPU (plan, awaiting Can's approval)
+# DFT check of the AlOOH isotope double difference on Kaggle CPU
 
-Status: plan only. Nothing has been computed or sent to Kaggle. Source: vault handoff `Handoff-2026-12-05-Kaggle-DFT.md`. Branch `post-hackathon`. The frozen F01 headline (decision 07) is not touched.
+Status: plan v2, reconciled between Claude (Opus 5.5) and Astra 6.2 (two rounds, xhigh; replies kept in the session scratchpad and summarised here). Can approved the timing probe on 5 Dec; it is running. **Production needs Can's separate approval of the measured forecast (section 5).** The scoring rule is pre-registered in `docs/predictions/P13_dft_alooh.md`, committed before any DFT value of X exists. The frozen F01 headline (decision 07) and the PIMD decisions 17 to 19 are not touched.
 
-## Question
+## 1. Question and limits
 
-Is the harmonic ΔΔF_iso(δ-AlOOH minus diaspore) of the three MLIPs reproduced by DFT on the same PES family they were trained on? This isolates MLIP error only. DFT here is still GGA and harmonic: it says nothing about functional error or anharmonicity.
+Does harmonic PBE reproduce the MLIP isotope double difference on the paper's testable pair?
 
-## Relation to existing decisions
+X = (F_D − F_H)(δ-AlOOH, mp-23807) − (F_D − F_H)(diaspore, mp-625152), 300 K, 0 GPa, each phase at its own static minimum, meV/atom (meV/H = 4 × meV/atom). Positive X: deuteration favours diaspore relative to δ.
 
-* C-terra-v2, W5: the benchmark bounds the MLIP double-difference error at about 0.5 meV/H but has no O-H pair. This plan adds one O-H pair. It closes W5 only for AlOOH.
-* Decisions 17 to 19 (P12 PIMD): pair 3 of P12 is the same pair (b = mp-23807, a = mp-625152, ddF_harm = +3.07 meV/H, MACE). PIMD measures the anharmonic correction on the MACE PES; this plan measures the error of the harmonic term itself. Orthogonal, no shared compute (PIMD is local GPU, paused since 24 Oct; this is Kaggle CPU).
-* Identity check: mp-625152 is diaspore (16 atoms, experimental), mp-23807 is δ-AlOOH (8 atoms, Pmn2_1). Decision 18 item 3 calls mp-625152 "delta-AlOOH"; the card, P12 and `mp_h.json` say diaspore. The label in decision 18 is a typo; the ids are right.
+Frozen comparators (`results/decompose_pairs.csv` line 246, direct endpoint subtraction): **MACE +0.768549, ORB +0.833569, MatterSim +0.518600 meV/atom**.
 
-## Phase 0 findings (zero compute, 5 Dec)
+What it can show: MLIP error against the PBE-family Hamiltonian it was trained on, for one O-H pair. What it cannot show: functional error, anharmonicity, proton disorder, the 10 to 20 GPa card shift, or the general F01 rule. It is not to be written as "DFT validates the rule".
 
-1. **The existing DFT reference is PBEsol, not PBE.** MDR `vasp-settings` for mp-23807: `GGA = PS`, ENCUT 520, 3x3x2 supercell, k 2x2x2. The 9 Nov QE pilot (`results/dft_pilot/`) also used `input_dft='pbesol'`. The MLIPs are trained on PBE(+U) data, so ML error is isolated only by PBE. Main runs use PBE; the MDR PBEsol δ-AlOOH force constants give a free functional-sensitivity point for one phase.
-2. **δ-AlOOH is DFT-stable at 0 GPa; the "imag_dft" flag is a missing-NAC artefact.** `benchmark.py` line 63 loads MDR data with `is_nac=False`. With NAC off the minimum is -2.42 THz at q = (0, 1/7, 0), 0.06 to 0.09% of mesh modes. With MDR's own Born charges (`is_nac=True`) there is no imaginary mode on 11x7x6 or 20x14x12 meshes. W5 used `imag_dft` to rule out O-H pairs ("the three O-H pairs with large ΔΔF all have DFT imaginary modes"); the same artefact may apply there. Reported here, not acted on in this plan.
-3. No usable DFT number for the pair exists in the repo: diaspore is in neither MDR nor the local MP phonon set, and the MP JSONs hold only band structure and DOS.
+Relation to other work:
+* W5 (C-terra-v2): adds one stable O-H pair to a benchmark that has none. Closes W5 for AlOOH only.
+* P12 PIMD pair 3 is the same pair. PIMD measures the anharmonic correction on the MACE PES; this measures the error of the harmonic term. Orthogonal; this DFT value does not replace P12's same-cell harmonic reference.
+* The 10/15/20 GPa card value is a QHA Gibbs difference with isotope-specific volume minimisation (`card_alooh.py`); a single Hessian cannot reproduce it. A pressure check would need a separately approved volume scan.
 
-## Target quantity (same definition as the MLIP numbers)
+## 2. Phase 0 findings (no compute)
 
-Harmonic ΔΔF_iso = [F_D - F_H](δ) - [F_D - F_H](diaspore) at 300 K (also 0 and 600 K), fixed relaxed geometry at 0 GPa, D mass 2.01410 u, translations removed as in `isoshift/phonons.py`, reported in meV/atom and meV/H with an assert that meV/H = 4 x meV/atom for AlOOH. MLIP counterparts already in the repo: +0.52 / +0.77 / +0.83 meV/atom (MatterSim / MACE / ORB), i.e. about +2.1 to +3.3 meV/H.
+1. **Existing DFT references are PBEsol.** MDR `vasp-settings` for mp-23807 has `GGA = PS`; the 9 Nov QE pilot used `input_dft='pbesol'` and the theoretical mp-625054, not diaspore, so its timing does not price this job.
+2. **δ-AlOOH is DFT-stable at 0 GPa; the archived "imag_dft" is a missing-NAC artefact.** `benchmark.py:63` loads MDR with `is_nac=False`: minimum −2.417 THz at q = (0, 1/7, 0), eigenvector 3% H, 53% Al, 44% O. With MDR's own Born charges: 0 of 11,088 (11×7×6) and 0 of 80,640 (20×14×12) modes below −0.05 THz. Reproduced independently by Astra (phonopy 4.8.3).
+3. **W5's hydroxide exclusions still stand.** With their own Born charges Ca(OH)2 mp-23879 (−3.38 THz), NaOH mp-23891 (−11.53) and RbOH mp-643043 (−9.98) stay unstable on doubled meshes (Astra). The NAC fix rescues only δ-AlOOH.
+4. **Label typo in decision 18, item 3:** mp-625152 is diaspore (Pnma, 16 atoms), not δ-AlOOH. The ids used in P12 are right.
+5. **Card mesh definition** (`decompose.py:61`): even, shifted, Γ-free mesh, each dimension `clip(2*round(40/L/2), 4, 12)`, modes kept only strictly above 0.1 THz, no NAC. δ 12×10×8 (all models); diaspore 12×8×4 (MACE), 12×10×4 (ORB, MatterSim), screen axis order. Diaspore MP axes (4.386, 9.387, 2.838 Å) differ from screen axes (2.838, 4.386, 9.387 Å): every grid below is in screen order and is mapped explicitly.
+6. `phonopy_with_masses` (`isoshift/phonons.py:139`) drops NAC parameters when cloning masses; the DFT path must carry Born charges through H/D remassing explicitly.
 
-Three settings, as in the existing benchmark:
-* (a) DFT on the DFT-relaxed geometry,
-* (b) each MLIP on the same DFT geometry, same supercell, same q-mesh (sampling error cancels),
-* (c) each MLIP on its own relaxed geometry (the published numbers).
+## 3. Method
 
-(a) vs (b) is the PES error; (b) vs (c) is the geometry error. A 15 GPa point (where the card's transition sits) is optional, decided after Phase 1 timing.
+* **Hamiltonian:** QE 7.6 (conda-forge), PBE, fixed occupations, no U, no dispersion. PSlibrary 1.0.0 PAW: `H.pbe-kjpaw_psl.1.0.0`, `O.pbe-n-kjpaw_psl.1.0.0`, `Al.pbe-n-kjpaw_psl.1.0.0`, SHA-256 pinned in the probe report. Same H potential for both isotopes. Masses H 1.00782503, D 2.01410178, O 15.999, Al 26.9815385 u.
+* **Geometry:** ordered MP structures, vc-relax at 0 GPa to max force ≤ 2×10⁻⁴ eV/Å and max stress component ≤ 0.02 GPa, re-relaxed at each electronic setting. Check after every relax: space group (31, 62), H donor identity, O-H, H···O, O···O, volume. A switched donor, centred proton or collapsed polymorph stops scoring.
+* **Phonons:** primitive-cell DFPT (`ph.x` → `q2r.x` → phonopy) or finite displacements in the MLIP's own 96-atom cells (δ 3×2×2, diaspore 3×2×1, 0.01 Å, 16 + 16 displacements). The probe timings decide (section 5); on a cost tie, matched FD wins because it gives setting (b) identical periodic sampling.
+* **NAC:** PBE Born charges and dielectric tensors for both phases. NAC-on is the physical reference and the stability gate; NAC-off with the same force constants is the like-for-like comparison with the MLIPs (which have no NAC) and is the scored X. X_on − X_off is reported.
+* **Thermodynamics:** the repository's code and constants on the card meshes, plus doubled and tripled meshes; original q-weight normalisation; 0.1 THz cutoff sensitivity reported.
 
-## Phases
+### Convergence (each row yields both phase shifts and X)
 
-**Phase 1, timing probe (needs approval).** One private Kaggle CPU notebook, about 1 h: QE 7.6 (conda-forge, as in `Projects/kaggle/qe-smoke`), PBE, SSSP-efficiency-type pseudopotentials. Diaspore primitive cell vc-relax at 0 GPa; one SCF of one supercell displacement; one DFPT irrep at Γ. Output: seconds per SCF iteration and per irrep on Kaggle hardware, peak memory. Also check Kaggle's current session and concurrency limits on kaggle.com/docs (the tool note says they are from memory). Decides finite displacements vs ph.x and gives a measured estimate.
+| Row | δ / diaspore grid (screen axes) | Setting |
+|---|---|---|
+| Coarse reference | 2×2×2 / 2×2×1 | 70/560 Ry, k spacing 0.25 Å⁻¹ |
+| Cutoff control | same | 60/480 Ry, 0.25 Å⁻¹ |
+| k control | same | 70/560 Ry, 0.32 Å⁻¹ |
+| Production range | 3×3×3 / 3×3×2 | 70/560 Ry, 0.25 Å⁻¹ |
+| Solver/geometry control | complete 2×1×1 pair | force/stress limits halved, SCF and response thresholds ×0.1 |
+| FD only | complete pair | 0.005 vs 0.01 Å |
 
-**Phase 2, production (needs a second approval with the measured estimate).** Both phases relaxed in PBE; harmonic phonons; checkpointed in pieces under 12 h, outputs pulled after each session. Convergence shown on the target ΔΔF_iso itself: cutoff (two values), k mesh (two densities), phonon sampling (two supercell sizes or q grids), and NAC on/off for DFT. MLIP settings (b) and (c) computed with the existing CPU code (few minutes, new force calls, also covered by this approval).
+DFPT q counts on the relaxed cells: about 12 irreducible q (coarse pair) and 16 (production pair), about 50 phase–q calculations in total with shared Γ. 4×4×4 / 4×4×2 is held in reserve for a range step that does not settle, if it fits the cap.
 
-**Phase 3, write-up.** `docs/findings/F14-dft-alooh.md` (next free number to be checked) with all three settings, convergence table, and limits. Whether it enters the paper is Can's call.
+**U** (numerical allowance) = sum of absolute changes in X from the last cutoff step, the k step, the coarse-to-production range step, integration (largest change across card, doubled and tripled meshes, and the 0.1 THz cutoff) and the solver/geometry control, plus displacement amplitude for FD. Acceptance grade U ≤ 0.10 meV/atom; 0.05 grade only if cutoff and k checks are also repeated at production range and still sum to ≤ 0.05. Missing controls, unresolved oscillation or U > 0.10 leave X unscored and reported as such.
 
-## Pre-registration (committed before any DFT number is seen)
+### MLIP side (CPU, small)
 
-* Sign test: DFT ΔΔF_iso(300 K, 0 GPa) has the MLIP sign (positive) and its value minus 2 u_conv is above zero.
-* Size test: |ΔΔF_DFT - ΔΔF_MLIP(b)| per model against max(2 u_conv, 0.5 meV/H), where 0.5 meV/H is the W5 benchmark MAE. Reported per model, no pass/fail headline.
-* u_conv = largest change of ΔΔF_iso across the convergence steps, added linearly.
-* Any outcome is reported, including a sign reversal.
+For each model: reproduce its frozen value first; then FD phonons at its own geometry and at the PBE geometry with the same range and integration mesh as the DFT comparison; record residual MLIP forces at the PBE geometry. This splits each residual into sampling, geometry and curvature parts. It explains the score; it does not change it.
 
-## Rough cost (not measured; Phase 1 replaces this)
+## 4. Kaggle execution
 
-The 9 Nov pilot ran a 96-atom PBEsol SCF in 16 to 20 min on 8 local processes. Kaggle has 2 physical cores at 2.2 GHz, so expect roughly 1 h per 96-atom displacement. Diaspore (Pnma, four 4c sites) and δ-AlOOH need on the order of 20 to 30 displacements together at one supercell size. With relaxations and one convergence doubling: about 40 to 60 Kaggle CPU hours, so 4 to 6 sequential 12 h sessions, fewer if Kaggle allows parallel CPU sessions. GPU quota is not used. Local machine is not used.
+Private notebooks, one writer. At most 10 h of scheduled work per 12 h session; long q points split with `start_irr`/`last_irr`; QE stopped cleanly before the deadline. Each run's `/kaggle/working` (≤ 20 GB, kept by Kaggle) is mounted as input to the next: input and UPF hashes, geometries, q/irrep manifest, finished dynamical blocks, logs, restart bundle, checksums verified on restore. Cross-session restore is demonstrated in the first production notebook before relying on it. Local machine: no DFT; MLIP CPU work with at most 4 workers. GPU quota is not used.
 
-## Limits
+## 5. Cost forecast (input to Can's production decision)
 
-PBE harmonic only. Proton disorder in δ-AlOOH, H-bond symmetrisation and anharmonicity are outside it. A match means "the MLIPs reproduce their training functional on this pair", not "the rule is validated by DFT".
+Budget proposal: 60 Kaggle notebook-hours, cap 80 including the probe. From the probe: per-irrep DFPT time summed over the real irrep lists, or per-displacement FD time (a δ displacement and larger-range FD cells still need timing), plus relaxations, Born charges, setup and checkpoints, plus 25% contingency on response work. If the probe and fixed overhead take about 16 h, about 35 h of response work fits the target and 51 h the cap.
+
+After the probe the conductor brings Can: the measured forecast for both routes, the recommended route (cheaper complete route that fits 80 h, 30 GB RAM and 20 GB output; matched FD on a tie), and the number of sessions. Production starts only on Can's go. If neither route fits, the forecast and the options are reported instead. Skipped or timed-out probe steps count as missing measurements.
+
+## 6. Output
+
+`docs/findings/F14-dft-alooh.md` (number to be checked when written): X with U and grade, both phase shifts, NAC-on value, the P13 verdicts per model, the MLIP split, every convergence row, every failed or incomplete run. Results under `results/dft_alooh/`. Whether it enters the paper is Can's call.
