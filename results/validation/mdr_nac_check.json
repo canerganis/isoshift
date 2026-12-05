@@ -1,0 +1,178 @@
+{
+ "note": "post hoc; MDR PBEsol force constants; acoustic modes at Gamma excluded from n_below",
+ "threshold_THz": -0.05,
+ "entries": {
+  "mp-23807": {
+   "name": "delta-AlOOH",
+   "nac_off_11x7x6_H": {
+    "min_THz": -2.4169,
+    "n_below": 6,
+    "n_modes": 11085
+   },
+   "nac_off_11x7x6_D": {
+    "min_THz": -2.3783,
+    "n_below": 6,
+    "n_modes": 11085
+   },
+   "nac_off_22x14x12_H": {
+    "min_THz": -2.4169,
+    "n_below": 44,
+    "n_modes": 88701
+   },
+   "nac_off_22x14x12_D": {
+    "min_THz": -2.3783,
+    "n_below": 44,
+    "n_modes": 88701
+   },
+   "nac_on_11x7x6_H": {
+    "min_THz": -0.0,
+    "n_below": 0,
+    "n_modes": 11085
+   },
+   "nac_on_11x7x6_D": {
+    "min_THz": -0.0,
+    "n_below": 0,
+    "n_modes": 11085
+   },
+   "nac_on_22x14x12_H": {
+    "min_THz": -0.0,
+    "n_below": 0,
+    "n_modes": 88701
+   },
+   "nac_on_22x14x12_D": {
+    "min_THz": -0.0,
+    "n_below": 0,
+    "n_modes": 88701
+   }
+  },
+  "mp-23879": {
+   "name": "Ca(OH)2",
+   "nac_off_8x8x6_H": {
+    "min_THz": -3.4324,
+    "n_below": 36,
+    "n_modes": 5757
+   },
+   "nac_off_8x8x6_D": {
+    "min_THz": -2.6066,
+    "n_below": 36,
+    "n_modes": 5757
+   },
+   "nac_off_16x16x12_H": {
+    "min_THz": -3.6457,
+    "n_below": 350,
+    "n_modes": 46077
+   },
+   "nac_off_16x16x12_D": {
+    "min_THz": -2.7604,
+    "n_below": 350,
+    "n_modes": 46077
+   },
+   "nac_on_8x8x6_H": {
+    "min_THz": -3.3806,
+    "n_below": 36,
+    "n_modes": 5757
+   },
+   "nac_on_8x8x6_D": {
+    "min_THz": -2.5689,
+    "n_below": 36,
+    "n_modes": 5757
+   },
+   "nac_on_16x16x12_H": {
+    "min_THz": -3.6459,
+    "n_below": 300,
+    "n_modes": 46077
+   },
+   "nac_on_16x16x12_D": {
+    "min_THz": -2.7602,
+    "n_below": 300,
+    "n_modes": 46077
+   }
+  },
+  "mp-23891": {
+   "name": "NaOH",
+   "nac_off_9x4x9_H": {
+    "min_THz": -11.5284,
+    "n_below": 153,
+    "n_modes": 5829
+   },
+   "nac_off_9x4x9_D": {
+    "min_THz": -8.5405,
+    "n_below": 153,
+    "n_modes": 5829
+   },
+   "nac_off_18x8x18_H": {
+    "min_THz": -11.5327,
+    "n_below": 1197,
+    "n_modes": 46653
+   },
+   "nac_off_18x8x18_D": {
+    "min_THz": -8.5405,
+    "n_below": 1193,
+    "n_modes": 46653
+   },
+   "nac_on_9x4x9_H": {
+    "min_THz": -11.5284,
+    "n_below": 161,
+    "n_modes": 5829
+   },
+   "nac_on_9x4x9_D": {
+    "min_THz": -8.5404,
+    "n_below": 161,
+    "n_modes": 5829
+   },
+   "nac_on_18x8x18_H": {
+    "min_THz": -11.5327,
+    "n_below": 1233,
+    "n_modes": 46653
+   },
+   "nac_on_18x8x18_D": {
+    "min_THz": -8.5404,
+    "n_below": 1233,
+    "n_modes": 46653
+   }
+  },
+  "mp-643043": {
+   "name": "RbOH",
+   "nac_off_7x7x5_H": {
+    "min_THz": -9.9756,
+    "n_below": 222,
+    "n_modes": 4407
+   },
+   "nac_off_7x7x5_D": {
+    "min_THz": -7.3707,
+    "n_below": 222,
+    "n_modes": 4407
+   },
+   "nac_off_14x14x10_H": {
+    "min_THz": -9.9785,
+    "n_below": 1732,
+    "n_modes": 35277
+   },
+   "nac_off_14x14x10_D": {
+    "min_THz": -7.372,
+    "n_below": 1732,
+    "n_modes": 35277
+   },
+   "nac_on_7x7x5_H": {
+    "min_THz": -9.9756,
+    "n_below": 210,
+    "n_modes": 4407
+   },
+   "nac_on_7x7x5_D": {
+    "min_THz": -7.3707,
+    "n_below": 210,
+    "n_modes": 4407
+   },
+   "nac_on_14x14x10_H": {
+    "min_THz": -9.9785,
+    "n_below": 1664,
+    "n_modes": 35277
+   },
+   "nac_on_14x14x10_D": {
+    "min_THz": -7.372,
+    "n_below": 1664,
+    "n_modes": 35277
+   }
+  }
+ }
+}
